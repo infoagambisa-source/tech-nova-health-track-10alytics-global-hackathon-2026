@@ -1,0 +1,47 @@
+area,number,value,definition,filters_cut,period
+1,"ICU occupancy, pre-pandemic (%)",72.3,Mean of icu_occupancy_pct,pandemic_phase = Pre-Pandemic,2018 Q1-2020 Q1
+1,"ICU occupancy, acute phase (%)",81.8,Mean of icu_occupancy_pct,pandemic_phase = Acute Pandemic,2020 Q2-2021 Q3
+1,ICU occupancy change (pts),9.5,ICU Acute minus ICU Pre,all regions,acute minus pre
+1,"ICU occupancy, recovery / post (%)",76.3 / 72.2,Mean of icu_occupancy_pct,Recovery; Post-Pandemic,2021 Q4-2022 Q4; 2023 Q1-2024 Q4
+1,Countries with higher ICU occupancy in acute phase,32 of 32,Country mean (acute) > country mean (pre),country level,acute vs pre
+1,"ICU change, range across countries (pts)",0.5 (Australia) to 19.9 (Egypt),Country mean acute minus country mean pre,country level,acute vs pre
+1,"ICU change, median across countries (pts)",9.8,Median of the 32 country changes,country level,acute vs pre
+1,"ED 4-hour, pre-pandemic (%)",81.1,Mean of ed_4hr_pct,Pre-Pandemic,2018 Q1-2020 Q1
+1,"ED 4-hour, lowest quarter (%)",64.6 (2022 Q3),Quarterly mean of ed_4hr_pct across all regions,all regions,all quarters
+1,"ED 4-hour, 2024 Q4 (%)",72.2,Quarterly mean of ed_4hr_pct,all regions,2024 Q4
+1,"ED 4-hour, biggest single-quarter drop (pts)",-4.6 (2021 Q4),Quarter-on-quarter change in the quarterly mean,all regions,all quarters
+1,Countries with ED 4-hour below the pre-pandemic baseline in 2024 Q4,32 of 32,country mean 2024 Q4 < country mean Pre-Pandemic,country level,2024 Q4
+1,Respiratory illness baseline (%),8.85,Mean of respiratory_illness_pct,years 2018-2019,2018-2019
+1,Respiratory illness peak (%),11.2 (2021 Q1),Quarterly mean across all regions,all regions,all quarters
+1,Respiratory illness first quarter back at baseline after the peak,2023 Q1,First quarter after the peak with quarterly mean <= baseline + 0.05,all regions,after peak
+2,"Elective wait 2019 -> 2021, overall (weeks)",9.0 -> 17.0,Mean of elective_wait_weeks,all regions,2019; 2021
+2,Countries with a higher wait in 2021 than 2019,32 of 32,Country mean 2021 minus country mean 2019 > 0,country level,2019 vs 2021
+2,"Wait change, range (weeks)",1.2 (New Zealand) to 21.6 (France),Country change 2019 -> 2021,country level,2019 vs 2021
+2,Countries within 2 weeks of the median rise,13 of 32 (median 7.8),|country change - median change| <= 2 weeks (our definition of 'similar'),country level,2019 vs 2021
+2,Nordic countries + Germany wait: 2019 / 2021 / 2024 (weeks),8.5 / 15.8 / 8.7,Mean of elective_wait_weeks,"Sweden, Norway, Denmark, Finland, Germany",by year; quarterly view from 2021 Q4
+2,UK elective wait 2019 -> 2024 (weeks),7.8 -> 15.5,Mean of elective_wait_weeks,United Kingdom regions,2019; 2024
+2,EU elective wait 2019 -> 2024 (weeks),8.9 -> 11.5,Equal mean of EU regions,is_eu_member = TRUE,2019; 2024
+3,"UK spend per person, 2018-2024 mean (USD)","4,781",Mean of health_spend_per_capita_usd,United Kingdom,2018-2024
+3,"EU spend per person, 2018-2024 mean (USD)","5,537",Equal mean of EU regions (not population-weighted),is_eu_member = TRUE,2018-2024
+3,"UK / EU spend per person, 2024 (USD)","5,307 / 6,126",Mean by year,UK; EU,2024
+3,"UK minus EU spend, 2024 (USD)",-820,UK mean minus EU mean,UK; EU,2024
+3,Years in which UK spend is below the EU mean,7 of 7,UK mean < EU mean by year,UK; EU,2018-2024
+4,Burnout index peak,72.3 (2022),Mean of burnout_index by survey_year,all regions,2018-2024
+4,Burnout index 2018 / 2024,58.1 / 63.7,Mean by year,all regions,2018; 2024
+4,"Vacancy vs burnout, Pearson r",0.58 (n=1484),Pearson r over region-year observations,"all regions, all years (descriptive only)",2018-2024
+4,"UK vs EU vacancy rate, 2018-2024 mean (%)",12.9 vs 7.8,Mean of vacancy_rate_pct,UK; EU,2018-2024
+4,"UK vs EU vacancy rate, 2022 (%)",16.7 vs 9.7,Mean of vacancy_rate_pct,UK; EU,2022
+4,"Burnout 2022 -> 2024, UK",74.1 -> 69.9 (-4.2),Mean of burnout_index,United Kingdom,2022; 2024
+4,"Burnout 2022 -> 2024, other high-income",72.2 -> 63.4 (-8.8),Mean of burnout_index,"income_group = High income, excluding UK (18 countries)",2022; 2024
+5,"Cardiovascular, highest region 2018 -> 2024 (%)",European Region: 10.3 -> 11.2,"Mean of cardiovascular_prevalence_pct (crude, all-age)",by WHO region,2018; 2024
+5,"Cardiovascular, regions rising 2018 -> 2024",6 of 6,2024 mean > 2018 mean,by WHO region,2018; 2024
+5,"Diabetes, highest region 2018 -> 2024 (%)",Eastern Mediterranean Region: 20.8 -> 21.5,"Mean of diabetes_prevalence_pct (age-adjusted, adults 20-79)",by WHO region,2018; 2024
+5,"Diabetes, regions rising 2018 -> 2024",6 of 6,2024 mean > 2018 mean,by WHO region,2018; 2024
+5,"Recorded cancer incidence per 100k, high income 2018 -> 2024",664.9 -> 688.5,"Mean of cancer_incidence_per_100k (crude, all-age)",income_group = High income,2018; 2024
+5,"Recorded cancer incidence per 100k, low income 2018 -> 2024",77.1 -> 68.5,"Mean of cancer_incidence_per_100k (crude, all-age)",income_group = Low income,2018; 2024
+5,"High-income / low-income recorded cancer ratio, 2024",10.1,Ratio of the two means,High vs Low income,2024
+Extra,"Excess mortality per 100k per quarter, by phase",0.1 / 22.5 / 19.8 / 10.3,Mean of excess_mortality_per_100k,Pre / Acute / Recovery / Post,by phase
+Extra,Length of stay range across years (days),7.31 to 7.35,Mean of avg_length_of_stay_days by year,all regions,2018-2024
+Extra,30-day readmission range across years (%),13.20 to 13.30,Mean of readmission_30d_pct by year,all regions,2018-2024
+Extra,Spend growth 2018 -> 2024 across countries (%),21.5 to 25.6,2024 mean / 2018 mean - 1 per country (nominal USD),country level,2018 vs 2024
+Extra,Countries where ED 4-hour fell 2018 -> 2024,32 of 32 (range -15.2 to -5.9 pts),2024 mean minus 2018 mean per country,country level,2018 vs 2024
