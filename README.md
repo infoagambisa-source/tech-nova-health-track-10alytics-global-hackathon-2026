@@ -32,7 +32,7 @@ Pages 08 onwards are the detail pages behind the summary pages.
 | Folder | Contents |
 |---|---|
 | `dashboard/` | `Tech_Nova_Health_Dashboard.pbix` (open in Power BI Desktop) and a PDF export of all pages |
-| `docs/` | `Tech_Nova_Analysis_Report.docx`, `Tech_Nova_Pitch_Deck.pdf`, `METHOD_NOTES.md` (every measure, filter, period and formula) |
+| `docs/` | `Tech_Nova_Analysis_Report.docx`, `Tech_Nova_Presentation.pdf`, `METHOD_NOTES.md` (every measure, filter, period and formula) |
 | `images/` | PNG screenshots of dashboard pages 01-07 |
 | `data/` | The supplied CSV files and data dictionary |
 | `demo/` | Captioned dashboard walkthrough video |
