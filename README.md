@@ -43,7 +43,8 @@ Pages 08 onwards are the detail pages behind the summary pages.
 2. Model: star schema with `country`, `date` and `health_system` dimensions and `fact_health_performance` and `workforce` fact tables. If Power BI asks for the data location, point it to the CSV files in `data/`.
 3. Every figure comes from DAX measures or visuals on those tables. `docs/METHOD_NOTES.md` lists the formula, filter and period for each headline number.
 4. Correlations (r) can be reproduced in Power BI with Quick measure > Correlation coefficient (spend vs ED 4-hour 0.58 and spend vs waits -0.54 by country; vacancy vs burnout 0.58 by workforce record).
-5. Optional: `verification/analysis.py` recomputes the numbers with Python (pandas, scipy). It is a cross-check, not needed to view the dashboard. The adjusted correlations (region and year averages removed) were computed there, outside Power BI.
+5. Demo video: `demo/Tech_Nova_Dashboard_Demo.mp4` (click the file, then Download or View raw)
+6. Optional: `verification/analysis.py` recomputes the numbers with Python (pandas, scipy). It is a cross-check, not needed to view the dashboard. The adjusted correlations (region and year averages removed) were computed there, outside Power BI.
 
 ## Limitations
 - Synthetic data. No real-world conclusions.
